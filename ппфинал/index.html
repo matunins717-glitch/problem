@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Газпроект Сервис Автоматики — аренда спецтехники</title>
+  <meta name="description" content="Газпроект Сервис Автоматики: аренда экскаваторов, погрузчиков, автокранов, самосвалов. Быстрое оформление, доставка, оператор, расчёт стоимости." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="На главную">
+        <strong>Газпроект Сервис Автоматики</strong>
+        <span>Аренда спецтехники • 24/7</span>
+      </a>
+
+      <nav class="nav" data-nav aria-label="Основное меню">
+        <a href="about.html">О компании</a>
+        <a href="catalog.html">Каталог</a>
+        <a href="contacts.html">Контакты</a>
+        <a href="reviews.html">Отзывы</a>
+        <a href="#" data-modal-open="#authModal">Вход и регистрация</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="burger" type="button" data-burger aria-label="Открыть меню" aria-expanded="false">
+          <span class="burger-lines" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </span>
+        </button>
+        <a class="btn btn-ghost" href="catalog.html">Смотреть каталог</a>
+        <button class="btn btn-accent" type="button" data-modal-open="#consultModal">Консультация</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-card">
+          <h1 class="hero-title">Аренда спецтехники для стройки, склада и промышленности</h1>
+          <p class="hero-sub">
+            Экскаваторы, погрузчики, автокраны, самосвалы и другая техника с подачей на объект.
+            Поможем подобрать модель под задачу и рассчитаем стоимость за минуту.
+          </p>
+
+          <div class="hero-badges" aria-label="Преимущества">
+            <span class="badge"><b>Техника</b> в отличном состоянии</span>
+            <span class="badge"><b>Доставка</b> по городу и области</span>
+            <span class="badge"><b>Оператор</b> по запросу</span>
+            <span class="badge"><b>Документы</b> для юр. лиц</span>
+          </div>
+        </div>
+
+        <aside class="hero-side" aria-label="Короткая информация">
+          <div class="mini-card">
+            <p class="mini-title">Горячая линия</p>
+            <p class="mini-value"><a href="tel:+79990000000">+7 (999) 000‑00‑00</a></p>
+            <p class="muted" style="margin:6px 0 0">Ответим в течение 10 минут</p>
+          </div>
+          <div class="mini-card">
+            <p class="mini-title">Средний срок подачи</p>
+            <p class="mini-value">от 2 часов</p>
+            <p class="muted" style="margin:6px 0 0">При наличии свободной техники</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" aria-label="О компании">
+      <div class="container grid-2">
+        <div class="card">
+          <h2 class="section-title">О компании</h2>
+          <p class="muted" style="margin:0">
+            «Газпроект Сервис Автоматики» — команда, которая помогает закрывать задачи на объекте без простоев:
+            аренда экскаваторов для котлованов и траншей, фронтальных и вилочных погрузчиков для склада,
+            автокранов для монтажа и самосвалов для вывоза/подвоза инертных материалов.
+          </p>
+          <div class="divider"></div>
+          <p class="muted" style="margin:0">
+            Мы подберём модель под ваш объём работ, уточним условия подъезда и выдадим понятный расчёт. Работаем с физическими и юридическими лицами.
+          </p>
+        </div>
+
+        <div class="card">
+          <h2 class="section-title">Как происходит заказ техники</h2>
+          <div class="steps">
+            <div class="step">
+              <div class="step-num">1</div>
+              <div>
+                <h3>Описываете задачу</h3>
+                <p>Тип работ, адрес, доступ на площадку, сроки.</p>
+              </div>
+            </div>
+            <div class="step">
+              <div class="step-num">2</div>
+              <div>
+                <h3>Подбираем технику</h3>
+                <p>Предлагаем 1–2 подходящие модели и цену за день.</p>
+              </div>
+            </div>
+            <div class="step">
+              <div class="step-num">3</div>
+              <div>
+                <h3>Оформляем документы</h3>
+                <p>Договор, счёт/акт (для юр. лиц), согласование времени.</p>
+              </div>
+            </div>
+            <div class="step">
+              <div class="step-num">4</div>
+              <div>
+                <h3>Подача и работа</h3>
+                <p>Техника приезжает на объект, выполняем работы без задержек.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Консультация">
+      <div class="container">
+        <div class="cta">
+          <div>
+            <strong>Нужна ли вам консультация?</strong>
+            <p>Поможем выбрать технику, оценить сроки и рассчитать бюджет аренды.</p>
+          </div>
+          <button class="btn btn-accent" type="button" data-modal-open="#consultModal">Получить консультацию</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Часто задаваемые вопросы">
+      <div class="container">
+        <h2 class="section-title">Часто задаваемые вопросы</h2>
+        <div class="faq">
+          <details class="faq-item">
+            <summary class="faq-q">
+              <span>Нужен ли оператор вместе с техникой?</span>
+              <span class="chev" aria-hidden="true">⌄</span>
+            </summary>
+            <div class="faq-a">
+              Обычно — да, так вы экономите время и снижаете риски. Но некоторые позиции доступны без оператора (обсуждаем при заказе).
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-q">
+              <span>Как считается стоимость аренды?</span>
+              <span class="chev" aria-hidden="true">⌄</span>
+            </summary>
+            <div class="faq-a">
+              Итог = цена за день × количество дней. На странице каждой машины есть калькулятор — можно указать даты или срок в днях.
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-q">
+              <span>Есть ли доставка на объект?</span>
+              <span class="chev" aria-hidden="true">⌄</span>
+            </summary>
+            <div class="faq-a">
+              Да, организуем подачу по городу и области. Время зависит от загруженности и расстояния (обычно от 2 часов).
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-col">
+        <strong>Связь</strong>
+        <a href="tel:+79990000000">+7 (999) 000‑00‑00</a>
+        <a href="mailto:info@gazproekt-service.ru">info@gazproekt-service.ru</a>
+        <span class="copyright">© <span id="year"></span> Газпроект Сервис Автоматики</span>
+      </div>
+      <div class="footer-col">
+        <strong>Соцсети</strong>
+        <a href="#" aria-label="Telegram">Telegram</a>
+        <a href="#" aria-label="VK">VK</a>
+        <a href="#" aria-label="WhatsApp">WhatsApp</a>
+      </div>
+      <div class="footer-col">
+        <strong>Навигация</strong>
+        <a href="about.html">О компании</a>
+        <a href="catalog.html">Каталог</a>
+        <a href="contacts.html">Контакты</a>
+        <a href="reviews.html">Отзывы</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="overlay" data-overlay aria-hidden="true"></div>
+
+  <section class="modal" id="authModal" aria-label="Вход и регистрация" role="dialog" aria-modal="true">
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <h3 class="modal-title">Вход и регистрация</h3>
+        <button class="icon-btn" type="button" data-modal-close aria-label="Закрыть">✕</button>
+      </div>
+      <form data-auth-form>
+        <div class="form-grid">
+          <div class="field">
+            <label for="authLogin">Логин</label>
+            <input id="authLogin" name="login" autocomplete="username" placeholder="например: manager" required />
+          </div>
+          <div class="field">
+            <label for="authPass">Пароль</label>
+            <input id="authPass" name="password" type="password" autocomplete="current-password" placeholder="••••••••" required />
+          </div>
+        </div>
+        <div class="divider"></div>
+        <div class="modal-actions">
+          <button class="btn btn-ghost" type="button" data-modal-close>Отмена</button>
+          <button class="btn btn-accent" type="submit">Продолжить</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <section class="modal" id="consultModal" aria-label="Консультация" role="dialog" aria-modal="true">
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <h3 class="modal-title">Получить консультацию</h3>
+        <button class="icon-btn" type="button" data-modal-close aria-label="Закрыть">✕</button>
+      </div>
+      <form data-consult-form>
+        <div class="form-grid">
+          <div class="field">
+            <label for="cName">Имя</label>
+            <input id="cName" name="name" placeholder="Иван" required />
+          </div>
+          <div class="field">
+            <label for="cPhone">Телефон</label>
+            <input id="cPhone" name="phone" inputmode="tel" placeholder="+7 (___) ___‑__‑__" required />
+          </div>
+          <div class="field" style="grid-column:1/-1">
+            <label for="cComment">Комментарий</label>
+            <textarea id="cComment" name="comment" placeholder="Что нужно сделать на объекте? Какая техника рассматривается?"></textarea>
+          </div>
+        </div>
+        <div class="divider"></div>
+        <div class="modal-actions">
+          <button class="btn btn-ghost" type="button" data-modal-close>Закрыть</button>
+          <button class="btn btn-accent" type="submit">Отправить</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <script>
+    document.getElementById("year").textContent = String(new Date().getFullYear());
+  </script>
+  <script src="js/script.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Контакты — Газпроект Сервис Автоматики</title>
+  <meta name="description" content="Контакты: адрес, телефон, email, мессенджеры и схема проезда. Газпроект Сервис Автоматики — аренда спецтехники." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="На главную">
+        <strong>Газпроект Сервис Автоматики</strong>
+        <span>Аренда спецтехники • 24/7</span>
+      </a>
+
+      <nav class="nav" data-nav aria-label="Основное меню">
+        <a href="about.html">О компании</a>
+        <a href="catalog.html">Каталог</a>
+        <a href="contacts.html">Контакты</a>
+        <a href="reviews.html">Отзывы</a>
+        <a href="#" data-modal-open="#authModal">Вход и регистрация</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="burger" type="button" data-burger aria-label="Открыть меню" aria-expanded="false">
+          <span class="burger-lines" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </span>
+        </button>
+        <a class="btn btn-ghost" href="catalog.html">Каталог</a>
+        <button class="btn btn-accent" type="button" data-modal-open="#consultModal">Консультация</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="card">
+          <h1 class="section-title" style="margin-bottom:10px">Контакты</h1>
+          <div class="contacts-grid">
+            <div class="card" style="box-shadow:none;background:rgba(255,255,255,.02)">
+              <h2 class="section-title" style="font-size:18px;margin:0 0 10px">Реквизиты и связь</h2>
+              <p class="muted" style="margin:0 0 10px">
+                <b style="color:var(--text)">Адрес:</b> г. Нефтеград, ул. Промышленная, д. 12, офис 305
+              </p>
+              <p class="muted" style="margin:0 0 10px">
+                <b style="color:var(--text)">Телефон:</b> <a href="tel:+79990000000">+7 (999) 000‑00‑00</a>
+              </p>
+              <p class="muted" style="margin:0 0 14px">
+                <b style="color:var(--text)">Email:</b> <a href="mailto:info@gazproekt-service.ru">info@gazproekt-service.ru</a>
+              </p>
+
+              <h3 class="section-title" style="font-size:16px;margin:0 0 10px">Мессенджеры</h3>
+              <div class="socials">
+                <a class="icon-link" href="#" aria-label="Telegram">
+                  <span class="icon" aria-hidden="true">TG</span>
+                  Telegram
+                </a>
+                <a class="icon-link" href="#" aria-label="VK">
+                  <span class="icon" aria-hidden="true">VK</span>
+                  VK
+                </a>
+                <a class="icon-link" href="#" aria-label="WhatsApp">
+                  <span class="icon" aria-hidden="true">WA</span>
+                  WhatsApp
+                </a>
+              </div>
+              <div class="divider"></div>
+              <button class="btn btn-accent" type="button" data-modal-open="#consultModal">Запросить подбор техники</button>
+            </div>
+
+            <div class="card" style="box-shadow:none;background:rgba(255,255,255,.02)">
+              <h2 class="section-title" style="font-size:18px;margin:0 0 10px">Схема проезда</h2>
+              <div class="map" role="img" aria-label="Схема проезда (заглушка)">
+                <div style="text-align:center">
+                  <div style="font-weight:750;color:var(--text);margin-bottom:6px">Схема проезда</div>
+                  <div class="muted">Здесь может быть iframe Яндекс.Карт или Google Maps</div>
+                </div>
+              </div>
+              <p class="muted" style="margin:12px 0 0">
+                Ориентир: промышленная зона, въезд со стороны ул. Нефтяников, парковка у входа.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-col">
+        <strong>Связь</strong>
+        <a href="tel:+79990000000">+7 (999) 000‑00‑00</a>
+        <a href="mailto:info@gazproekt-service.ru">info@gazproekt-service.ru</a>
+        <span class="copyright">© <span id="year"></span> Газпроект Сервис Автоматики</span>
+      </div>
+      <div class="footer-col">
+        <strong>Соцсети</strong>
+        <a href="#" aria-label="Telegram">Telegram</a>
+        <a href="#" aria-label="VK">VK</a>
+        <a href="#" aria-label="WhatsApp">WhatsApp</a>
+      </div>
+      <div class="footer-col">
+        <strong>Навигация</strong>
+        <a href="about.html">О компании</a>
+        <a href="catalog.html">Каталог</a>
+        <a href="contacts.html">Контакты</a>
+        <a href="reviews.html">Отзывы</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="overlay" data-overlay aria-hidden="true"></div>
+
+  <section class="modal" id="authModal" aria-label="Вход и регистрация" role="dialog" aria-modal="true">
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <h3 class="modal-title">Вход и регистрация</h3>
+        <button class="icon-btn" type="button" data-modal-close aria-label="Закрыть">✕</button>
+      </div>
+      <form data-auth-form>
+        <div class="form-grid">
+          <div class="field">
+            <label for="authLogin">Логин</label>
+            <input id="authLogin" name="login" autocomplete="username" placeholder="например: manager" required />
+          </div>
+          <div class="field">
+            <label for="authPass">Пароль</label>
+            <input id="authPass" name="password" type="password" autocomplete="current-password" placeholder="••••••••" required />
+          </div>
+        </div>
+        <div class="divider"></div>
+        <div class="modal-actions">
+          <button class="btn btn-ghost" type="button" data-modal-close>Отмена</button>
+          <button class="btn btn-accent" type="submit">Продолжить</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <section class="modal" id="consultModal" aria-label="Консультация" role="dialog" aria-modal="true">
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <h3 class="modal-title">Получить консультацию</h3>
+        <button class="icon-btn" type="button" data-modal-close aria-label="Закрыть">✕</button>
+      </div>
+      <form data-consult-form>
+        <div class="form-grid">
+          <div class="field">
+            <label for="cName">Имя</label>
+            <input id="cName" name="name" placeholder="Иван" required />
+          </div>
+          <div class="field">
+            <label for="cPhone">Телефон</label>
+            <input id="cPhone" name="phone" inputmode="tel" placeholder="+7 (___) ___‑__‑__" required />
+          </div>
+          <div class="field" style="grid-column:1/-1">
+            <label for="cComment">Комментарий</label>
+            <textarea id="cComment" name="comment" placeholder="Что нужно сделать на объекте? Какая техника рассматривается?"></textarea>
+          </div>
+        </div>
+        <div class="divider"></div>
+        <div class="modal-actions">
+          <button class="btn btn-ghost" type="button" data-modal-close>Закрыть</button>
+          <button class="btn btn-accent" type="submit">Отправить</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <script>
+    document.getElementById("year").textContent = String(new Date().getFullYear());
+  </script>
+  <script src="js/script.js"></script>
+</body>
+</html>
+

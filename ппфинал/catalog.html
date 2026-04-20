@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Каталог — Газпроект Сервис Автоматики</title>
+  <meta name="description" content="Каталог спецтехники: экскаваторы, погрузчики, автокраны, самосвалы. Фильтрация по типу и страницы каждой машины с калькулятором аренды." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="На главную">
+        <strong>Газпроект Сервис Автоматики</strong>
+        <span>Аренда спецтехники • 24/7</span>
+      </a>
+
+      <nav class="nav" data-nav aria-label="Основное меню">
+        <a href="about.html">О компании</a>
+        <a href="catalog.html">Каталог</a>
+        <a href="contacts.html">Контакты</a>
+        <a href="reviews.html">Отзывы</a>
+        <a href="#" data-modal-open="#authModal">Вход и регистрация</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="burger" type="button" data-burger aria-label="Открыть меню" aria-expanded="false">
+          <span class="burger-lines" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </span>
+        </button>
+        <a class="btn btn-ghost" href="contacts.html">Связаться</a>
+        <button class="btn btn-accent" type="button" data-modal-open="#consultModal">Консультация</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" data-catalog>
+      <div class="container">
+        <div class="card">
+          <h1 class="section-title" style="margin-bottom:10px">Каталог спецтехники</h1>
+          <p class="muted" style="margin:0 0 14px">
+            Выберите тип техники и откройте страницу модели — там есть характеристики и калькулятор аренды.
+          </p>
+
+          <div class="filters" aria-label="Фильтры каталога">
+            <button class="chip is-active" type="button" data-filter="all">Все</button>
+            <button class="chip" type="button" data-filter="excavator">Экскаваторы</button>
+            <button class="chip" type="button" data-filter="loader">Погрузчики</button>
+            <button class="chip" type="button" data-filter="crane">Краны</button>
+            <button class="chip" type="button" data-filter="dump">Самосвалы</button>
+          </div>
+
+          <div class="catalog-grid">
+            <article class="tech-card" data-tech-card data-type="excavator">
+              <div class="thumb" aria-hidden="true">
+                <svg width="74" height="44" viewBox="0 0 74 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M7 30h25l6-9h10l6 9h13" stroke="rgba(255,255,255,.75)" stroke-width="2" stroke-linecap="round"/>
+                  <circle cx="20" cy="33" r="6" stroke="rgba(255,138,0,.9)" stroke-width="2"/>
+                  <circle cx="55" cy="33" r="6" stroke="rgba(255,138,0,.9)" stroke-width="2"/>
+                </svg>
+              </div>
+              <div class="tech-body">
+                <h3 class="tech-title">Экскаватор JCB JS160 (гусеничный)</h3>
+                <p class="tech-meta">Ковш 0.9 м³ • Глубина копания до 6 м</p>
+                <span class="pill">от 12 500 ₽/день</span>
+              </div>
+              <div class="tech-footer">
+                <a class="btn btn-accent" href="machines/machine-1.html">Подробнее</a>
+              </div>
+            </article>
+
+            <article class="tech-card" data-tech-card data-type="excavator">
+              <div class="thumb" aria-hidden="true">
+                <svg width="74" height="44" viewBox="0 0 74 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M10 29h22l8-11h10l7 11h7" stroke="rgba(255,255,255,.75)" stroke-width="2" stroke-linecap="round"/>
+                  <circle cx="22" cy="33" r="6" stroke="rgba(255,138,0,.9)" stroke-width="2"/>
+                  <circle cx="52" cy="33" r="6" stroke="rgba(255,138,0,.9)" stroke-width="2"/>
+                </svg>
+              </div>
+              <div class="tech-body">
+                <h3 class="tech-title">Экскаватор Hyundai R210W (колёсный)</h3>
+                <p class="tech-meta">Ковш 1.0 м³ • Мобильный для городских работ</p>
+                <span class="pill">от 13 900 ₽/день</span>
+              </div>
+              <div class="tech-footer">
+                <a class="btn btn-accent" href="machines/machine-2.html">Подробнее</a>
+              </div>
+            </article>
+
+            <article class="tech-card" data-tech-card data-type="loader">
+              <div class="thumb" aria-hidden="true">
+                <svg width="74" height="44" viewBox="0 0 74 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M9 28h26l6-8h8l6 8h10" stroke="rgba(255,255,255,.75)" stroke-width="2" stroke-linecap="round"/>
+                  <path d="M12 26l8-8h10" stroke="rgba(255,178,88,.85)" stroke-width="2" stroke-linecap="round"/>
+                  <circle cx="21" cy="33" r="6" stroke="rgba(255,138,0,.9)" stroke-width="2"/>
+                  <circle cx="53" cy="33" r="6" stroke="rgba(255,138,0,.9)" stroke-width="2"/>
+                </svg>
+              </div>
+              <div class="tech-body">
+                <h3 class="tech-title">Фронтальный погрузчик XCMG LW300FN</h3>
+                <p class="tech-meta">Ковш 1.8 м³ • Грузоподъёмность 3 т</p>
+                <span class="pill">от 9 900 ₽/день</span>
+              </div>
+              <div class="tech-footer">
+                <a class="btn btn-accent" href="machines/machine-3.html">Подробнее</a>
+              </div>
+            </article>
+
+            <article class="tech-card" data-tech-card data-type="loader">
+              <div class="thumb" aria-hidden="true">
+                <svg width="74" height="44" viewBox="0 0 74 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M8 29h24l7-10h10l6 10h12" stroke="rgba(255,255,255,.75)" stroke-width="2" stroke-linecap="round"/>
+                  <path d="M36 18h10" stroke="rgba(255,178,88,.85)" stroke-width="2" stroke-linecap="round"/>
+                  <circle cx="20" cy="33" r="6" stroke="rgba(255,138,0,.9)" stroke-width="2"/>
+                  <circle cx="54" cy="33" r="6" stroke="rgba(255,138,0,.9)" stroke-width="2"/>
+                </svg>
+              </div>
+              <div class="tech-body">
+                <h3 class="tech-title">Вилочный погрузчик Toyota 8FD25 (дизель)</h3>
+                <p class="tech-meta">Грузоподъёмность 2.5 т • Высота подъёма 3 м</p>
+                <span class="pill">от 6 500 ₽/день</span>
+              </div>
+              <div class="tech-footer">
+                <a class="btn btn-accent" href="machines/machine-4.html">Подробнее</a>
+              </div>
+            </article>
+
+            <article class="tech-card" data-tech-card data-type="crane">
+              <div class="thumb" aria-hidden="true">
+                <svg width="74" height="44" viewBox="0 0 74 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M10 31h40" stroke="rgba(255,255,255,.75)" stroke-width="2" stroke-linecap="round"/>
+                  <path d="M26 30l20-16" stroke="rgba(255,178,88,.85)" stroke-width="2" stroke-linecap="round"/>
+                  <path d="M47 14h12" stroke="rgba(255,178,88,.85)" stroke-width="2" stroke-linecap="round"/>
+                  <circle cx="20" cy="33" r="6" stroke="rgba(255,138,0,.9)" stroke-width="2"/>
+                  <circle cx="44" cy="33" r="6" stroke="rgba(255,138,0,.9)" stroke-width="2"/>
+                </svg>
+              </div>
+              <div class="tech-body">
+                <h3 class="tech-title">Автокран Ивановец КС‑45717 (25 т)</h3>
+                <p class="tech-meta">Стрела до 21 м • Для монтажа и погрузки</p>
+                <span class="pill">от 18 500 ₽/день</span>
+              </div>
+              <div class="tech-footer">
+                <a class="btn btn-accent" href="machines/machine-5.html">Подробнее</a>
+              </div>
+            </article>
+
+            <article class="tech-card" data-tech-card data-type="crane">
+              <div class="thumb" aria-hidden="true">
+                <svg width="74" height="44" viewBox="0 0 74 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M8 31h44" stroke="rgba(255,255,255,.75)" stroke-width="2" stroke-linecap="round"/>
+                  <path d="M24 30l18-12" stroke="rgba(255,178,88,.85)" stroke-width="2" stroke-linecap="round"/>
+                  <path d="M43 18h16" stroke="rgba(255,178,88,.85)" stroke-width="2" stroke-linecap="round"/>
+                  <circle cx="18" cy="33" r="6" stroke="rgba(255,138,0,.9)" stroke-width="2"/>
+                  <circle cx="46" cy="33" r="6" stroke="rgba(255,138,0,.9)" stroke-width="2"/>
+                </svg>
+              </div>
+              <div class="tech-body">
+                <h3 class="tech-title">Автокран XCMG QY50K (50 т)</h3>
+                <p class="tech-meta">Стрела до 40 м • Тяжёлый монтаж</p>
+                <span class="pill">от 34 900 ₽/день</span>
+              </div>
+              <div class="tech-footer">
+                <a class="btn btn-accent" href="machines/machine-6.html">Подробнее</a>
+              </div>
+            </article>
+
+            <article class="tech-card" data-tech-card data-type="dump">
+              <div class="thumb" aria-hidden="true">
+                <svg width="74" height="44" viewBox="0 0 74 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M10 30h30l6-8h10l8 8" stroke="rgba(255,255,255,.75)" stroke-width="2" stroke-linecap="round"/>
+                  <path d="M23 22h16" stroke="rgba(255,178,88,.85)" stroke-width="2" stroke-linecap="round"/>
+                  <circle cx="22" cy="33" r="6" stroke="rgba(255,138,0,.9)" stroke-width="2"/>
+                  <circle cx="52" cy="33" r="6" stroke="rgba(255,138,0,.9)" stroke-width="2"/>
+                </svg>
+              </div>
+              <div class="tech-body">
+                <h3 class="tech-title">Самосвал КАМАЗ 6520 (20 т)</h3>
+                <p class="tech-meta">Кузов 12 м³ • Вывоз грунта, доставка щебня</p>
+                <span class="pill">от 11 400 ₽/день</span>
+              </div>
+              <div class="tech-footer">
+                <a class="btn btn-accent" href="machines/machine-7.html">Подробнее</a>
+              </div>
+            </article>
+
+            <article class="tech-card" data-tech-card data-type="dump">
+              <div class="thumb" aria-hidden="true">
+                <svg width="74" height="44" viewBox="0 0 74 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M9 30h32l6-9h9l9 9" stroke="rgba(255,255,255,.75)" stroke-width="2" stroke-linecap="round"/>
+                  <path d="M25 21h14" stroke="rgba(255,178,88,.85)" stroke-width="2" stroke-linecap="round"/>
+                  <circle cx="23" cy="33" r="6" stroke="rgba(255,138,0,.9)" stroke-width="2"/>
+                  <circle cx="54" cy="33" r="6" stroke="rgba(255,138,0,.9)" stroke-width="2"/>
+                </svg>
+              </div>
+              <div class="tech-body">
+                <h3 class="tech-title">Самосвал Scania P440 (25 т)</h3>
+                <p class="tech-meta">Кузов 16 м³ • Магистральные перевозки</p>
+                <span class="pill">от 15 900 ₽/день</span>
+              </div>
+              <div class="tech-footer">
+                <a class="btn btn-accent" href="machines/machine-8.html">Подробнее</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-col">
+        <strong>Связь</strong>
+        <a href="tel:+79990000000">+7 (999) 000‑00‑00</a>
+        <a href="mailto:info@gazproekt-service.ru">info@gazproekt-service.ru</a>
+        <span class="copyright">© <span id="year"></span> Газпроект Сервис Автоматики</span>
+      </div>
+      <div class="footer-col">
+        <strong>Соцсети</strong>
+        <a href="#" aria-label="Telegram">Telegram</a>
+        <a href="#" aria-label="VK">VK</a>
+        <a href="#" aria-label="WhatsApp">WhatsApp</a>
+      </div>
+      <div class="footer-col">
+        <strong>Навигация</strong>
+        <a href="about.html">О компании</a>
+        <a href="catalog.html">Каталог</a>
+        <a href="contacts.html">Контакты</a>
+        <a href="reviews.html">Отзывы</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="overlay" data-overlay aria-hidden="true"></div>
+
+  <section class="modal" id="authModal" aria-label="Вход и регистрация" role="dialog" aria-modal="true">
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <h3 class="modal-title">Вход и регистрация</h3>
+        <button class="icon-btn" type="button" data-modal-close aria-label="Закрыть">✕</button>
+      </div>
+      <form data-auth-form>
+        <div class="form-grid">
+          <div class="field">
+            <label for="authLogin">Логин</label>
+            <input id="authLogin" name="login" autocomplete="username" placeholder="например: manager" required />
+          </div>
+          <div class="field">
+            <label for="authPass">Пароль</label>
+            <input id="authPass" name="password" type="password" autocomplete="current-password" placeholder="••••••••" required />
+          </div>
+        </div>
+        <div class="divider"></div>
+        <div class="modal-actions">
+          <button class="btn btn-ghost" type="button" data-modal-close>Отмена</button>
+          <button class="btn btn-accent" type="submit">Продолжить</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <section class="modal" id="consultModal" aria-label="Консультация" role="dialog" aria-modal="true">
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <h3 class="modal-title">Получить консультацию</h3>
+        <button class="icon-btn" type="button" data-modal-close aria-label="Закрыть">✕</button>
+      </div>
+      <form data-consult-form>
+        <div class="form-grid">
+          <div class="field">
+            <label for="cName">Имя</label>
+            <input id="cName" name="name" placeholder="Иван" required />
+          </div>
+          <div class="field">
+            <label for="cPhone">Телефон</label>
+            <input id="cPhone" name="phone" inputmode="tel" placeholder="+7 (___) ___‑__‑__" required />
+          </div>
+          <div class="field" style="grid-column:1/-1">
+            <label for="cComment">Комментарий</label>
+            <textarea id="cComment" name="comment" placeholder="Что нужно сделать на объекте? Какая техника рассматривается?"></textarea>
+          </div>
+        </div>
+        <div class="divider"></div>
+        <div class="modal-actions">
+          <button class="btn btn-ghost" type="button" data-modal-close>Закрыть</button>
+          <button class="btn btn-accent" type="submit">Отправить</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <script>
+    document.getElementById("year").textContent = String(new Date().getFullYear());
+  </script>
+  <script src="js/script.js"></script>
+</body>
+</html>
+
